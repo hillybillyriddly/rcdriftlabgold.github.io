@@ -1,0 +1,12 @@
+{
+  "publicKeyJwk": {
+    "key_ops": [
+      "verify"
+    ],
+    "ext": true,
+    "kty": "EC",
+    "x": "RPph8lHkwA-4l7bgcUrC_Vu4KFotFx0XJ_XJswNCK4o",
+    "y": "RW9lnbIHhtDc4wywVN8b0nM-73L2_Bv7pbn00754ay0",
+    "crv": "P-256"
+  }
+}

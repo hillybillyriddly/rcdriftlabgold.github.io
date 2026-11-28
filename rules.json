@@ -1,0 +1,46 @@
+{
+  "launchAt": null,
+  "cupsOpenAfterDays": 90,
+  "tracks": [
+    "TRACK_ID_1",
+    "TRACK_ID_2",
+    "TRACK_ID_3"
+  ],
+  "fleet": [
+    "CAR_ID_1",
+    "CAR_ID_2",
+    "CAR_ID_3"
+  ],
+  "devOnly": [
+    "p1_dev"
+  ],
+  "maxScore": 1000000,
+  "prizeOverrides": {
+    "YYYY-MM": "MCLAREN_CAR_ID"
+  },
+  "openWithinDays": 14,
+  "warnDays": 3,
+  "styles": {
+    "list": [
+      "STYLE_1",
+      "STYLE_2",
+      "STYLE_3"
+    ],
+    "perCar": {},
+    "signature": {
+      "MCLAREN_CAR_ID": "MCLAREN_SIGNATURE_STYLE"
+    }
+  },
+  "eggs": {
+    "MCLAREN_CAR_ID": {
+      "map": "MAP_ID",
+      "styles": [
+        "KEY_STYLE_1",
+        "KEY_STYLE_2"
+      ],
+      "from": "Hunter",
+      "message": "Hey, glad you found the key. Enjoy these styles.",
+      "grant": "drivers"
+    }
+  }
+}
